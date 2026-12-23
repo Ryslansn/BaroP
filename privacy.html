@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Baro Privacy Policy / Політика конфіденційності Baro</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav><a href="#en">English</a><a href="#uk">Українською</a></nav>
+<section id="en" lang="en">
+<h1>Baro: Privacy Policy</h1>
+<p>Effective date: 23 December 2026<br>
+Developer: JenkinsLab. Contact: <a href="mailto:betench2@gmail.com">betench2@gmail.com</a>.</p>
+<h2>In short</h2>
+<p>Baro has no account, no ads and no analytics. Your headache diary stays on your phone and is not sent to the developer. The app uses the internet for one thing: to get the weather forecast for a city from the Norwegian Meteorological Institute (MET Norway).</p>
+<h2>What the app processes</h2>
+<ul>
+  <li>Headache diary: the time and strength of each entry, the medicine names you type and the possible triggers you tick.</li>
+  <li>Air pressure: readings from the phone's barometer, if it has one (about every 15 minutes), and pressure values from the forecast.</li>
+  <li>The city: its name, country, coordinates and time zone, taken from a list built into the app. At first the app suggests a city from your phone's time zone; you can change it.</li>
+  <li>Settings and technical notes: alert settings and quiet hours, whether the phone has a barometer, the last alert, and when the forecast was last requested.</li>
+</ul>
+<p>The app does not use your device location and does not ask for location permission.</p>
+<h2>Where it stays</h2>
+<p>These records are kept in the app's private storage and processed on your phone. Android backup is switched off for this app. When you share the summary for your doctor, the PDF or image is written to the app's cache, and the next one of the same kind overwrites it.</p>
+<h2>What leaves the phone</h2>
+<h3>The forecast request to api.met.no</h3>
+<p>To get the forecast, the app sends an encrypted (HTTPS) request to api.met.no, the weather service of MET Norway. It contains:</p>
+<ul>
+  <li>the latitude and longitude of the chosen city, rounded to 4 decimal places (the coordinates of the city from the built-in list, not of your phone);</li>
+  <li>an identification line (User-Agent) with the app name and version and the address of its Google Play page: <code>Baro/1.0 (+https://play.google.com/store/apps/details?id=ua.baro)</code>;</li>
+  <li>the date of the previous forecast, so that the server can answer that nothing has changed.</li>
+</ul>
+<p>As with any internet connection, MET Norway also sees your IP address. No diary entries, sensor readings, names, account or device identifiers are sent. Requests are made when a city is chosen and then in the background, normally no more than once an hour. Because the city is first suggested from your time zone, requests for the suggested city can be made before you change it. MET Norway handles these requests under its own terms and privacy policy.</p>
+<h3>What you share or open yourself</h3>
+<p>When you press share, the doctor summary (which contains information from your diary) goes to the app you choose, and that app's privacy policy applies. "Privacy policy" opens your browser. Google Play handles the purchase of the app; the developer does not receive your payment card details.</p>
+<h2>Permissions</h2>
+<ul>
+  <li>Internet: to get the forecast.</li>
+  <li>Notifications: to warn you about a pressure fall. You can refuse or turn them off.</li>
+  <li>Network state, keep awake, run after restart, foreground service: added by the Android WorkManager library, which runs the periodic pressure reading and forecast check in the background.</li>
+</ul>
+<p>The barometer needs no permission.</p>
+<h2>Retention and deletion</h2>
+<p>Pressure readings older than 120 days are removed automatically, and readings older than 3 days are thinned to about one per hour. Diary entries are kept until you delete them (the app holds up to 5,000). You can delete any entry in the app. Clearing the app's data or uninstalling it removes everything the app stored. Files you have already shared or saved elsewhere are not affected.</p>
+<h2>Not medical advice</h2>
+<p>Baro is a diary and a pressure indicator. It does not diagnose, treat or predict any condition.</p>
+<h2>Children</h2>
+<p>The app is not directed at children.</p>
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be published at the same address with a new effective date.</p>
+<h2>Contact</h2>
+<p>JenkinsLab, <a href="mailto:betench2@gmail.com">betench2@gmail.com</a></p>
+<p>Weather data: MET Norway.</p>
+</section>
+<hr>
+<section id="uk" lang="uk">
+<h1>Baro: Політика конфіденційності</h1>
+<p>Дата набрання чинності: 23 грудня 2026 р.<br>
+Розробник: JenkinsLab. Контакт: <a href="mailto:betench2@gmail.com">betench2@gmail.com</a>.</p>
+<h2>Коротко</h2>
+<p>У Baro немає облікового запису, реклами й аналітики. Щоденник головного болю залишається на телефоні й не надсилається розробнику. Інтернет потрібен лише для одного: отримати прогноз погоди для міста від Норвезького метеорологічного інституту (MET Norway).</p>
+<h2>Що обробляє застосунок</h2>
+<ul>
+  <li>Щоденник головного болю: час і силу кожного запису, введені тобою назви ліків і позначені можливі тригери.</li>
+  <li>Атмосферний тиск: виміри барометра телефона, якщо він є (приблизно кожні 15 хвилин), і значення тиску з прогнозу.</li>
+  <li>Місто: назву, країну, координати й часовий пояс із вбудованого в застосунок списку. Спочатку застосунок пропонує місто за часовим поясом телефона; його можна змінити.</li>
+  <li>Налаштування й службові позначки: параметри попереджень і тихі години, чи є в телефоні барометр, останнє попередження та час останнього запиту прогнозу.</li>
+</ul>
+<p>Застосунок не використовує місцезнаходження пристрою й не просить дозволу на геолокацію.</p>
+<h2>Де це зберігається</h2>
+<p>Ці записи лежать у приватному сховищі застосунку й обробляються на телефоні. Резервне копіювання Android для застосунку вимкнене. Коли ти ділишся сторінкою для лікаря, PDF або картинка записується в кеш застосунку; наступний файл того самого типу її перезаписує.</p>
+<h2>Що залишає телефон</h2>
+<h3>Запит прогнозу до api.met.no</h3>
+<p>Щоб отримати прогноз, застосунок надсилає зашифрований (HTTPS) запит до api.met.no, служби погоди MET Norway. У ньому є:</p>
+<ul>
+  <li>широта й довгота обраного міста, округлені до 4 знаків після коми (це координати міста з вбудованого списку, а не твого телефона);</li>
+  <li>рядок ідентифікації (User-Agent) з назвою й версією застосунку та адресою його сторінки в Google Play: <code>Baro/1.0 (+https://play.google.com/store/apps/details?id=ua.baro)</code>;</li>
+  <li>дата попереднього прогнозу, щоб сервер міг відповісти, що нічого не змінилося.</li>
+</ul>
+<p>Як і при будь-якому з'єднанні з інтернетом, MET Norway бачить також твою IP-адресу. Записи щоденника, виміри датчика, імена, облікові дані чи ідентифікатори пристрою не надсилаються. Запити робляться, коли обрано місто, а потім у фоні, зазвичай не частіше разу на годину. Оскільки місто спершу пропонується за часовим поясом, запити для запропонованого міста можуть піти ще до того, як ти його зміниш. MET Norway обробляє ці запити за власними умовами й політикою конфіденційності.</p>
+<h3>Те, чим ти ділишся або що відкриваєш сам</h3>
+<p>Після натискання «Поділитися» сторінку для лікаря (у ній є дані зі щоденника) отримує вибраний тобою застосунок, і далі діє його політика конфіденційності. «Політика конфіденційності» відкриває браузер. Покупку застосунку обробляє Google Play; розробник не отримує даних твоєї платіжної картки.</p>
+<h2>Дозволи</h2>
+<ul>
+  <li>Інтернет: щоб отримати прогноз.</li>
+  <li>Сповіщення: щоб попередити про спад тиску. Можна відмовити або вимкнути.</li>
+  <li>Стан мережі, утримання пристрою активним, запуск після перезавантаження, служба переднього плану: додає бібліотека Android WorkManager, яка у фоні періодично читає тиск і перевіряє прогноз.</li>
+</ul>
+<p>Для барометра дозвіл не потрібен.</p>
+<h2>Зберігання й видалення</h2>
+<p>Виміри тиску, старші за 120 днів, видаляються автоматично, а старші за 3 дні проріджуються приблизно до одного на годину. Записи щоденника зберігаються, доки ти їх не видалиш (застосунок вміщує до 5000). Будь-який запис можна видалити в застосунку. Очищення даних або видалення застосунку стирає все, що він зберіг. Файли, якими ти вже поділився чи які зберіг деінде, це не зачіпає.</p>
+<h2>Не медична порада</h2>
+<p>Baro є щоденником і показником тиску. Він не діагностує, не лікує й не передбачає жодних станів.</p>
+<h2>Діти</h2>
+<p>Застосунок не призначений для дітей.</p>
+<h2>Зміни</h2>
+<p>Якщо політика зміниться, нову версію буде опубліковано за тією самою адресою з новою датою.</p>
+<h2>Контакт</h2>
+<p>JenkinsLab, <a href="mailto:betench2@gmail.com">betench2@gmail.com</a></p>
+<p>Дані про погоду: MET Norway.</p>
+</section>
+</body>
+</html>
